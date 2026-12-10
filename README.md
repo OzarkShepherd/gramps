@@ -44,7 +44,8 @@ The following packages are **STRONGLY RECOMMENDED** to be installed:
 
  Used to show maps in the [Geography Category](https://gramps-project.org/wiki/index.php?title=Gramps_6.0_Wiki_Manual_-_Categories#Geography_Category).
  It may be osmgpsmap, osm-gps-map, or python-osmgpsmap,
- but the Python bindings for this must also be present, so gir1.2-osmgpsmap-1.0.
+ but the Python bindings for this must also be present, so gir1.2-osmgpsmap-1.0. It needs to be
+ osmgpsmap 1.2.1 or higher.
  Without this the GeoView will not be active.
 
 * [**Graphviz**](http://www.graphviz.org)
@@ -116,7 +117,7 @@ Python bindings for Oracle Berkeley database. Only needed to upgrade older Gramp
  to a place name. This is used if you already have osmgpsmap installed.
  If installed, when you add or link a place from the map, you have a red line
  at the end of the table for selection.
- The package name is usually gir1.2-geocodeglib-1.0 or geocode-glib.
+ The package name is usually gir1.2-geocodeglib-2.0 or geocode-glib.
 
 * [**fontconfig**](https://www.freedesktop.org/wiki/Software/fontconfig/)
 
